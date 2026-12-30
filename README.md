@@ -1,16 +1,19 @@
-## Hi there 👋
+# Uday Singh Software
+## We engineer technology that moves businesses forward.
+From digital products and intelligent automation to secure infrastructure, we build the systems that help ambitious businesses evolve.
 
-<!--
-**udaysinghsoftware/udaysinghsoftware** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Digital Transformation & Software Engineering — Gurugram · Delhi NCR · India · Worldwide
 
-Here are some ideas to get you started:
+### What we build
+- Digital Experiences — corporate websites, web applications, e-commerce
+- Software & Product Engineering — custom software, SaaS, APIs, integrations
+- AI & Business Automation — assistants, workflow automation, dashboards
+- Cloud, infrastructure and security by design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### How we work
+1. Engineering first — working, maintainable software
+2. Business outcomes first — measurable operational and commercial results
+3. Security by design — identity, access control, data protection, resilience
+
+### Discuss your project
+contactudaysingh1@gmail.com

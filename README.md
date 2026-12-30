@@ -2,7 +2,7 @@
 ## We engineer technology that moves businesses forward.
 From digital products and intelligent automation to secure infrastructure, we build the systems that help ambitious businesses evolve.
 
-Digital Transformation & Software Engineering — Gurugram · Delhi NCR · India · Worldwide
+Digital Transformation & Software Engineering — Faridabad · Delhi NCR · India · Worldwide
 
 ### What we build
 - Digital Experiences — corporate websites, web applications, e-commerce
